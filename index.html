@@ -1,0 +1,2449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аренда JAC J7 в Санкт-Петербурге — Прокат JAC J7</title>
+    <meta name="description" content="Аренда JAC J7 в Санкт-Петербурге. Комфортный автомобиль для поездок, командировок и отпуска. Прозрачные условия, быстрое оформление.">
+    
+    <style>
+        /* ===== Базовые настройки ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-bg: #FFFFFF;
+            --color-bg-alt: #F5F7F8;
+            --color-text: #2C3E50;
+            --color-text-light: #5A6C7D;
+            --color-accent: #2A9D8F;
+            --color-accent-hover: #238578;
+            --color-accent-light: #E8F5F3;
+            --color-border: #E1E8ED;
+            --shadow-sm: 0 2px 8px rgba(44, 62, 80, 0.06);
+            --shadow-md: 0 4px 16px rgba(44, 62, 80, 0.08);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --max-width: 1200px;
+            --transition: 0.25s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--color-text);
+            background-color: var(--color-bg);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== Шапка ===== */
+        .header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--color-border);
+            z-index: 100;
+        }
+
+        .header__inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--color-text);
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .logo__icon {
+            width: 36px;
+            height: 36px;
+            background: var(--color-accent);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .logo__text span {
+            color: var(--color-accent);
+        }
+
+        .nav {
+            display: flex;
+            gap: 28px;
+        }
+
+        .nav__link {
+            color: var(--color-text-light);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color var(--transition);
+        }
+
+        .nav__link:hover {
+            color: var(--color-accent);
+        }
+
+        .header__actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-shrink: 0;
+        }
+
+        .header__phone {
+            color: var(--color-text);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: color var(--transition);
+        }
+
+        .header__phone:hover {
+            color: var(--color-accent);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all var(--transition);
+            white-space: nowrap;
+        }
+
+        .btn--primary {
+            background-color: var(--color-accent);
+            color: white;
+        }
+
+        .btn--primary:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn--outline {
+            background-color: transparent;
+            color: var(--color-accent);
+            border: 2px solid var(--color-accent);
+        }
+
+        .btn--outline:hover {
+            background-color: var(--color-accent);
+            color: white;
+        }
+
+        .btn--lg {
+            padding: 16px 32px;
+            font-size: 16px;
+        }
+
+        /* Мобильное меню */
+        .burger {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 28px;
+            height: 20px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .burger span {
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: var(--color-text);
+            border-radius: 2px;
+            transition: all var(--transition);
+        }
+
+        /* ===== Первый экран ===== */
+        .hero {
+            padding: 80px 0 100px;
+            background: linear-gradient(135deg, var(--color-bg) 0%, var(--color-accent-light) 100%);
+        }
+
+        .hero__inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero__title {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 20px;
+            color: var(--color-text);
+        }
+
+        .hero__title span {
+            color: var(--color-accent);
+        }
+
+        .hero__subtitle {
+            font-size: 18px;
+            color: var(--color-text-light);
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+
+        .hero__buttons {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+
+        .hero__features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .feature__icon {
+            flex-shrink: 0;
+            width: 40px;
+            height: 40px;
+            background-color: var(--color-accent-light);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+        }
+
+        .feature__text {
+            font-size: 15px;
+            color: var(--color-text);
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        /* Заглушка изображения автомобиля */
+        .hero__image {
+            background-color: var(--color-bg-alt);
+            border: 2px dashed var(--color-border);
+            border-radius: var(--radius-lg);
+            aspect-ratio: 4 / 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-light);
+            font-size: 14px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* ===== Заглушки для будущих секций ===== */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section--alt {
+            background-color: var(--color-bg-alt);
+        }
+
+        .section__title {
+            font-size: 36px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 16px;
+            color: var(--color-text);
+        }
+
+        .section__subtitle {
+            font-size: 17px;
+            color: var(--color-text-light);
+            text-align: center;
+            margin-bottom: 48px;
+            max-width: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .placeholder {
+            background-color: white;
+            border: 2px dashed var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 60px 20px;
+            text-align: center;
+            color: var(--color-text-light);
+            font-size: 15px;
+        }
+
+        /* ===== Подвал ===== */
+        .footer {
+            background-color: var(--color-text);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 40px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: var(--color-accent);
+        }
+
+        /* ===== Адаптивность ===== */
+        @media (max-width: 900px) {
+            .hero__inner {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero__title {
+                font-size: 36px;
+            }
+
+            .hero {
+                padding: 60px 0 80px;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .section__title {
+                font-size: 28px;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .nav,
+            .header__phone {
+                display: none;
+            }
+
+            .burger {
+                display: flex;
+            }
+
+            .hero__title {
+                font-size: 30px;
+            }
+
+            .hero__subtitle {
+                font-size: 16px;
+            }
+
+            .hero__features {
+                grid-template-columns: 1fr;
+            }
+
+            .btn--lg {
+                width: 100%;
+                padding: 14px 24px;
+            }
+
+            .hero__buttons {
+                flex-direction: column;
+            }
+
+            .hero__buttons .btn {
+                width: 100%;
+            }
+        }
+
+        /* Мобильное меню (открывается) */
+        .nav--open {
+            display: flex;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background-color: white;
+            flex-direction: column;
+            padding: 20px;
+            gap: 16px;
+            border-bottom: 1px solid var(--color-border);
+            box-shadow: var(--shadow-md);
+        }
+		        /* ===== Блок "Об автомобиле" ===== */
+        .about__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            margin-bottom: 64px;
+        }
+
+        .about__image {
+            background-color: var(--color-bg-alt);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about__image svg {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+        }
+
+        .about__heading {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--color-text);
+        }
+
+        .about__text {
+            font-size: 16px;
+            color: var(--color-text-light);
+            line-height: 1.7;
+            margin-bottom: 32px;
+        }
+
+        .specs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .spec {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px;
+            background-color: var(--color-bg-alt);
+            border-radius: var(--radius-md);
+            transition: all var(--transition);
+        }
+
+        .spec:hover {
+            background-color: var(--color-accent-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .spec__icon {
+            flex-shrink: 0;
+            width: 48px;
+            height: 48px;
+            background-color: var(--color-accent-light);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+        }
+
+        .spec__content {
+            flex: 1;
+        }
+
+        .spec__label {
+            font-size: 13px;
+            color: var(--color-text-light);
+            margin-bottom: 4px;
+        }
+
+        .spec__value {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        .scenarios__title {
+            font-size: 24px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 32px;
+            color: var(--color-text);
+        }
+
+        .scenarios__grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .scenario {
+            text-align: center;
+            padding: 32px 20px;
+            background-color: white;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--color-border);
+            transition: all var(--transition);
+        }
+
+        .scenario:hover {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .scenario__icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 20px;
+            background-color: var(--color-accent-light);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+        }
+
+        .scenario__title {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: var(--color-text);
+        }
+
+        .scenario__text {
+            font-size: 14px;
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+
+        /* Адаптивность для блока "Об автомобиле" */
+        @media (max-width: 900px) {
+            .about__grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .scenarios__grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .specs {
+                grid-template-columns: 1fr;
+            }
+
+            .scenarios__grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about__heading {
+                font-size: 24px;
+            }
+
+            .scenarios__title {
+                font-size: 20px;
+            }
+        }
+		        /* ===== Блок "Сколько стоит" ===== */
+        .pricing {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-bottom: 40px;
+        }
+
+        .pricing__card {
+            background-color: white;
+            border-radius: var(--radius-lg);
+            padding: 40px 32px;
+            border: 2px solid var(--color-border);
+            display: flex;
+            flex-direction: column;
+            transition: all var(--transition);
+            position: relative;
+        }
+
+        .pricing__card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-accent);
+        }
+
+        .pricing__card--popular {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .pricing__badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--color-accent);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .pricing__header {
+            text-align: center;
+            margin-bottom: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .pricing__title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--color-text);
+        }
+
+        .pricing__price {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .pricing__amount {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--color-accent);
+        }
+
+        .pricing__period {
+            font-size: 14px;
+            color: var(--color-text-light);
+        }
+
+        .pricing__features {
+            list-style: none;
+            margin-bottom: 32px;
+            flex: 1;
+        }
+
+        .pricing__features li {
+            padding: 12px 0;
+            padding-left: 32px;
+            position: relative;
+            font-size: 15px;
+            color: var(--color-text);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .pricing__features li:last-child {
+            border-bottom: none;
+        }
+
+        .pricing__features li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A9D8F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        .pricing__card .btn {
+            width: 100%;
+        }
+
+        .pricing__note {
+            text-align: center;
+            font-size: 14px;
+            color: var(--color-text-light);
+            max-width: 640px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Адаптивность для блока тарифов */
+        @media (max-width: 900px) {
+            .pricing {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .pricing__card--popular {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .pricing__card {
+                padding: 32px 24px;
+            }
+
+            .pricing__title {
+                font-size: 20px;
+            }
+
+            .pricing__amount {
+                font-size: 28px;
+            }
+        }
+		        /* ===== Блок "Как арендовать" ===== */
+        .steps {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-top: 48px;
+        }
+
+        .step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+        }
+
+        .step__number {
+            position: absolute;
+            top: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 32px;
+            height: 32px;
+            background-color: var(--color-accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+            z-index: 2;
+        }
+
+        .step__icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            background-color: var(--color-accent-light);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+            border: 3px solid white;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .step__title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--color-text);
+        }
+
+        .step__text {
+            font-size: 14px;
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+
+        .step__arrow {
+            flex-shrink: 0;
+            margin-top: 40px;
+            color: var(--color-border);
+        }
+
+        /* Адаптивность для блока шагов */
+        @media (max-width: 900px) {
+            .steps {
+                flex-direction: column;
+                gap: 32px;
+            }
+
+            .step {
+                text-align: left;
+                display: grid;
+                grid-template-columns: auto 1fr;
+                gap: 20px;
+                align-items: center;
+            }
+
+            .step__number {
+                position: static;
+                transform: none;
+                grid-column: 1;
+                grid-row: 1 / 3;
+            }
+
+            .step__icon {
+                margin: 0;
+                grid-column: 2;
+                grid-row: 1;
+                width: 60px;
+                height: 60px;
+            }
+
+            .step__title {
+                grid-column: 2;
+                grid-row: 2;
+                margin-bottom: 8px;
+            }
+
+            .step__text {
+                grid-column: 2;
+                grid-row: 3;
+            }
+
+            .step__arrow {
+                display: none;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .step__icon {
+                width: 56px;
+                height: 56px;
+            }
+
+            .step__title {
+                font-size: 16px;
+            }
+
+            .step__text {
+                font-size: 13px;
+            }
+        }
+		        /* ===== Блок "Что нужно для аренды" ===== */
+        .requirements {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .requirement {
+            background-color: white;
+            border-radius: var(--radius-lg);
+            padding: 40px 32px;
+            border: 1px solid var(--color-border);
+            transition: all var(--transition);
+        }
+
+        .requirement:hover {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .requirement__icon {
+            width: 64px;
+            height: 64px;
+            background-color: var(--color-accent-light);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+            margin-bottom: 24px;
+        }
+
+        .requirement__title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--color-text);
+        }
+
+        .requirement__list {
+            list-style: none;
+        }
+
+        .requirement__list li {
+            padding: 10px 0;
+            padding-left: 28px;
+            position: relative;
+            font-size: 15px;
+            color: var(--color-text);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .requirement__list li:last-child {
+            border-bottom: none;
+        }
+
+        .requirement__list li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A9D8F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        /* ===== Блок "Условия аренды" ===== */
+        .conditions-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        .condition {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 24px;
+            background-color: var(--color-bg-alt);
+            border-radius: var(--radius-md);
+            transition: all var(--transition);
+        }
+
+        .condition:hover {
+            background-color: var(--color-accent-light);
+            transform: translateX(4px);
+        }
+
+        .condition__icon {
+            flex-shrink: 0;
+            width: 48px;
+            height: 48px;
+            background-color: white;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .condition__content {
+            flex: 1;
+        }
+
+        .condition__label {
+            font-size: 13px;
+            color: var(--color-text-light);
+            margin-bottom: 4px;
+        }
+
+        .condition__value {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        /* Адаптивность для блоков условий */
+        @media (max-width: 900px) {
+            .requirements {
+                grid-template-columns: 1fr;
+            }
+
+            .conditions-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .requirement {
+                padding: 32px 24px;
+            }
+
+            .requirement__title {
+                font-size: 18px;
+            }
+
+            .condition {
+                padding: 20px;
+                gap: 16px;
+            }
+
+            .condition__icon {
+                width: 44px;
+                height: 44px;
+            }
+
+            .condition__value {
+                font-size: 15px;
+            }
+        }
+		        /* ===== Блок "Безопасность и доверие" ===== */
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .trust-card {
+            text-align: center;
+            padding: 32px 24px;
+            background-color: white;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-border);
+            transition: all var(--transition);
+        }
+
+        .trust-card:hover {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .trust-card__icon {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto 24px;
+            background-color: var(--color-accent-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+        }
+
+        .trust-card__title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--color-text);
+        }
+
+        .trust-card__text {
+            font-size: 14px;
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+
+        /* Адаптивность для блока доверия */
+        @media (max-width: 900px) {
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .trust-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-card {
+                padding: 28px 20px;
+            }
+
+            .trust-card__title {
+                font-size: 17px;
+            }
+
+            .trust-card__text {
+                font-size: 13px;
+            }
+        }
+		        /* ===== Блок FAQ ===== */
+        .faq-list {
+            max-width: 800px;
+            margin: 48px auto 0;
+        }
+
+        .faq-item {
+            background-color: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: all var(--transition);
+        }
+
+        .faq-item:hover {
+            border-color: var(--color-accent);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 20px 24px;
+            background: none;
+            border: none;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--color-text);
+            transition: all var(--transition);
+        }
+
+        .faq-question:hover {
+            background-color: var(--color-bg-alt);
+        }
+
+        .faq-question__text {
+            flex: 1;
+        }
+
+        .faq-question__icon {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            background-color: var(--color-accent-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+            transition: transform var(--transition);
+        }
+
+        .faq-item.active .faq-question__icon {
+            transform: rotate(180deg);
+            background-color: var(--color-accent);
+            color: white;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 24px 20px;
+        }
+
+        .faq-answer p {
+            font-size: 15px;
+            color: var(--color-text-light);
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .faq-answer p:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-answer ul {
+            list-style: none;
+            margin: 12px 0;
+        }
+
+        .faq-answer ul li {
+            padding: 8px 0;
+            padding-left: 24px;
+            position: relative;
+            font-size: 15px;
+            color: var(--color-text);
+        }
+
+        .faq-answer ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 16px;
+            height: 16px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232A9D8F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        /* Адаптивность для FAQ */
+        @media (max-width: 600px) {
+            .faq-question {
+                padding: 16px 20px;
+                font-size: 15px;
+            }
+
+            .faq-item.active .faq-answer {
+                padding: 0 20px 16px;
+            }
+
+            .faq-answer p,
+            .faq-answer ul li {
+                font-size: 14px;
+            }
+        }
+		        /* ===== Форма заявки ===== */
+        .form-wrapper {
+            max-width: 560px;
+            margin: 48px auto 0;
+            position: relative;
+        }
+
+        .contact-form {
+            background-color: white;
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--color-text);
+            margin-bottom: 8px;
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            font-size: 15px;
+            color: var(--color-text);
+            background-color: white;
+            transition: all var(--transition);
+            font-family: inherit;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 3px var(--color-accent-light);
+        }
+
+        .form-input::placeholder,
+        .form-textarea::placeholder {
+            color: var(--color-text-light);
+            opacity: 0.6;
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .contact-form .btn {
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .form-note {
+            text-align: center;
+            font-size: 13px;
+            color: var(--color-text-light);
+            margin-top: 16px;
+        }
+
+        .form-note a {
+            color: var(--color-accent);
+            text-decoration: none;
+        }
+
+        .form-note a:hover {
+            text-decoration: underline;
+        }
+
+        /* Уведомление об успешной отправке */
+        .form-success {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: white;
+            border-radius: var(--radius-lg);
+            padding: 60px 40px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+        }
+
+        .form-success.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .form-success__icon {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto 24px;
+            background-color: #10B981;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .form-success__title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--color-text);
+        }
+
+        .form-success__text {
+            font-size: 16px;
+            color: var(--color-text-light);
+        }
+
+        /* Адаптивность для формы */
+        @media (max-width: 600px) {
+            .contact-form {
+                padding: 32px 24px;
+            }
+
+            .form-success {
+                padding: 48px 24px;
+            }
+
+            .form-success__title {
+                font-size: 20px;
+            }
+
+            .form-success__text {
+                font-size: 15px;
+            }
+        }
+		        /* ===== Блок "Контакты" ===== */
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        .contact-card {
+            text-align: center;
+            padding: 32px 20px;
+            background-color: var(--color-bg-alt);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-border);
+            transition: all var(--transition);
+        }
+
+        .contact-card:hover {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .contact-card__icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 20px;
+            background-color: var(--color-accent-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+        }
+
+        .contact-card__title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--color-text);
+        }
+
+        .contact-card__text {
+            font-size: 15px;
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+
+        .contact-card__link {
+            color: var(--color-accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color var(--transition);
+        }
+
+        .contact-card__link:hover {
+            color: var(--color-accent-hover);
+            text-decoration: underline;
+        }
+
+        .messengers {
+            margin-top: 48px;
+            text-align: center;
+        }
+
+        .messengers__title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--color-text);
+        }
+
+        .messengers__links {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .messenger-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background-color: white;
+            border: 2px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            color: var(--color-text);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all var(--transition);
+        }
+
+        .messenger-link:hover {
+            border-color: var(--color-accent);
+            color: var(--color-accent);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* Адаптивность для контактов */
+        @media (max-width: 900px) {
+            .contacts-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .contacts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-card {
+                padding: 28px 20px;
+            }
+
+            .messengers__title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <div class="logo__icon">J7</div>
+                <div class="logo__text">Прокат <span>JAC J7</span></div>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#about" class="nav__link">Об автомобиле</a>
+                <a href="#price" class="nav__link">Цены</a>
+                <a href="#how" class="nav__link">Как арендовать</a>
+                <a href="#conditions" class="nav__link">Условия</a>
+                <a href="#faq" class="nav__link">Вопросы</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="tel:" class="header__phone"></a>
+                <a href="#contact" class="btn btn--primary">Оставить заявку</a>
+                <button class="burger" id="burger" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ПЕРВЫЙ ЭКРАН ===== -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Аренда <span>JAC J7</span> в&nbsp;Санкт&#8209;Петербурге
+                </h1>
+                <p class="hero__subtitle">
+                    Комфортный автомобиль для поездок по городу, командировок и отпуска. 
+                    Прозрачные условия, быстрое оформление и удобная подача.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="#contact" class="btn btn--primary btn--lg">Оставить заявку</a>
+                    <a href="#price" class="btn btn--outline btn--lg">Узнать цены</a>
+                </div>
+
+                <div class="hero__features">
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <div class="feature__text">Без скрытых условий</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="feature__text">Оформление за 15 минут</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="feature__text">Подача по СПб и области</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <div class="feature__text">Без ограничения пробега</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero__image">
+                Здесь будет фото автомобиля JAC J7
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ЗАГЛУШКИ ДЛЯ БУДУЩИХ СЕКЦИЙ ===== -->
+    <section class="section" id="about">
+    <div class="container">
+        <h2 class="section__title">Об автомобиле JAC J7</h2>
+        <p class="section__subtitle">Современный седан с продуманным дизайном и экономичным двигателем</p>
+
+        <div class="about__grid">
+            <div class="about__image">
+                <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Кузов автомобиля -->
+                    <path d="M 80 150 L 100 120 L 150 100 L 250 100 L 300 120 L 320 150 L 320 170 L 80 170 Z" 
+                          fill="#2A9D8F" opacity="0.15" stroke="#2A9D8F" stroke-width="2"/>
+                    
+                    <!-- Крыша -->
+                    <path d="M 150 100 L 160 80 L 240 80 L 250 100" 
+                          fill="#2A9D8F" opacity="0.2" stroke="#2A9D8F" stroke-width="2"/>
+                    
+                    <!-- Окна -->
+                    <rect x="165" y="85" width="30" height="20" rx="2" fill="#E8F5F3" stroke="#2A9D8F" stroke-width="1.5"/>
+                    <rect x="205" y="85" width="30" height="20" rx="2" fill="#E8F5F3" stroke="#2A9D8F" stroke-width="1.5"/>
+                    
+                    <!-- Колёса -->
+                    <circle cx="130" cy="170" r="22" fill="#2C3E50"/>
+                    <circle cx="130" cy="170" r="14" fill="#5A6C7D"/>
+                    <circle cx="130" cy="170" r="8" fill="#2C3E50"/>
+                    
+                    <circle cx="270" cy="170" r="22" fill="#2C3E50"/>
+                    <circle cx="270" cy="170" r="14" fill="#5A6C7D"/>
+                    <circle cx="270" cy="170" r="8" fill="#2C3E50"/>
+                    
+                    <!-- Фары -->
+                    <ellipse cx="90" cy="140" rx="8" ry="12" fill="#F5F7F8" stroke="#2A9D8F" stroke-width="1.5"/>
+                    <ellipse cx="310" cy="140" rx="8" ry="12" fill="#F5F7F8" stroke="#2A9D8F" stroke-width="1.5"/>
+                    
+                    <!-- Дверные ручки -->
+                    <rect x="175" y="130" width="15" height="3" rx="1.5" fill="#2A9D8F"/>
+                    <rect x="215" y="130" width="15" height="3" rx="1.5" fill="#2A9D8F"/>
+                </svg>
+            </div>
+
+            <div class="about__content">
+                <h3 class="about__heading">Комфорт и надёжность</h3>
+                <p class="about__text">
+                    JAC J7 — это современный седан, который сочетает стильный дизайн, 
+                    просторный салон и экономичный расход топлива. Идеально подходит 
+                    для комфортных поездок по городу и за его пределами.
+                </p>
+
+                <div class="specs">
+                    <div class="spec">
+                        <div class="spec__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 12h18M3 6h18M3 18h18"/>
+                            </svg>
+                        </div>
+                        <div class="spec__content">
+                            <div class="spec__label">Двигатель</div>
+                            <div class="spec__value">1.5T, 174 л.с.</div>
+                        </div>
+                    </div>
+
+                    <div class="spec">
+                        <div class="spec__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <div class="spec__content">
+                            <div class="spec__label">Коробка передач</div>
+                            <div class="spec__value">CVT (вариатор)</div>
+                        </div>
+                    </div>
+
+                    <div class="spec">
+                        <div class="spec__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 3l18 18M3 21l18-18"/>
+                                <circle cx="12" cy="12" r="9"/>
+                            </svg>
+                        </div>
+                        <div class="spec__content">
+                            <div class="spec__label">Расход топлива</div>
+                            <div class="spec__value">~7 л/100 км</div>
+                        </div>
+                    </div>
+
+                    <div class="spec">
+                        <div class="spec__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <div class="spec__content">
+                            <div class="spec__label">Вместимость</div>
+                            <div class="spec__value">5 пассажиров</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scenarios">
+            <h3 class="scenarios__title">Для каких ситуаций подходит</h3>
+            <div class="scenarios__grid">
+                <div class="scenario">
+                    <div class="scenario__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h4 class="scenario__title">Поездки по городу</h4>
+                    <p class="scenario__text">Маневренный и экономичный — идеален для ежедневных поездок на работу, встреч и деловых поездок</p>
+                </div>
+
+                <div class="scenario">
+                    <div class="scenario__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h4 class="scenario__title">Командировки</h4>
+                    <p class="scenario__text">Комфортный салон и просторный багажник — удобно для длительных поездок с вещами</p>
+                </div>
+
+                <div class="scenario">
+                    <div class="scenario__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 8l4 4-4 4M7 8l-4 4 4 4"/>
+                            <path d="M3 12h18"/>
+                        </svg>
+                    </div>
+                    <h4 class="scenario__title">Поездки на выходные</h4>
+                    <p class="scenario__text">Без ограничения пробега — езжайте куда хотите без дополнительных платежей за километры</p>
+                </div>
+
+                <div class="scenario">
+                    <div class="scenario__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h4 class="scenario__title">Трансферы и встречи</h4>
+                    <p class="scenario__text">Стильный внешний вид и комфортный салон — подойдёт для встречи гостей или трансфера в аэропорт</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section section--alt" id="price">
+    <div class="container">
+        <h2 class="section__title">Сколько стоит</h2>
+        <p class="section__subtitle">Прозрачные тарифы без скрытых платежей. Выберите подходящий вариант</p>
+
+        <div class="pricing">
+            <div class="pricing__card">
+                <div class="pricing__header">
+                    <h3 class="pricing__title">1 сутки</h3>
+                    <div class="pricing__price">
+                        <span class="pricing__amount">от ___ ₽</span>
+                        <span class="pricing__period">в день</span>
+                    </div>
+                </div>
+                <ul class="pricing__features">
+                    <li>Без ограничения пробега</li>
+                    <li>Подача по Санкт-Петербургу</li>
+                    <li>Оформление за 15 минут</li>
+                    <li>Поддержка 24/7</li>
+                </ul>
+                <a href="#contact" class="btn btn--outline">Выбрать</a>
+            </div>
+
+            <div class="pricing__card pricing__card--popular">
+                <div class="pricing__badge">Популярный</div>
+                <div class="pricing__header">
+                    <h3 class="pricing__title">1 неделя</h3>
+                    <div class="pricing__price">
+                        <span class="pricing__amount">от ___ ₽</span>
+                        <span class="pricing__period">за 7 дней</span>
+                    </div>
+                </div>
+                <ul class="pricing__features">
+                    <li>Без ограничения пробега</li>
+                    <li>Подача по СПб и области</li>
+                    <li>Оформление за 15 минут</li>
+                    <li>Поддержка 24/7</li>
+                    <li>Выгоднее посуточной аренды</li>
+                </ul>
+                <a href="#contact" class="btn btn--primary">Выбрать</a>
+            </div>
+
+            <div class="pricing__card">
+                <div class="pricing__header">
+                    <h3 class="pricing__title">1 месяц</h3>
+                    <div class="pricing__price">
+                        <span class="pricing__amount">от ___ ₽</span>
+                        <span class="pricing__period">за 30 дней</span>
+                    </div>
+                </div>
+                <ul class="pricing__features">
+                    <li>Без ограничения пробега</li>
+                    <li>Подача по СПб и области</li>
+                    <li>Оформление за 15 минут</li>
+                    <li>Поддержка 24/7</li>
+                    <li>Самый выгодный тариф</li>
+                </ul>
+                <a href="#contact" class="btn btn--outline">Выбрать</a>
+            </div>
+        </div>
+
+        <p class="pricing__note">
+            * Залог, страховка и дополнительные услуги уточняются у менеджера. 
+            Минимальный срок аренды — 1 сутки.
+        </p>
+    </div>
+</section>
+
+    <section class="section" id="how">
+    <div class="container">
+        <h2 class="section__title">Как арендовать</h2>
+        <p class="section__subtitle">Всего 4 простых шага — и автомобиль ваш</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step__number">1</div>
+                <div class="step__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                        <polyline points="10 9 9 9 8 9"/>
+                    </svg>
+                </div>
+                <h3 class="step__title">Оставьте заявку</h3>
+                <p class="step__text">Заполните короткую форму на сайте или позвоните нам. Это займёт 2 минуты</p>
+            </div>
+
+            <div class="step__arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                </svg>
+            </div>
+
+            <div class="step">
+                <div class="step__number">2</div>
+                <div class="step__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                </div>
+                <h3 class="step__title">Обсудите условия</h3>
+                <p class="step__text">Менеджер свяжется с вами в течение 15 минут и уточнит все детали аренды</p>
+            </div>
+
+            <div class="step__arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                </svg>
+            </div>
+
+            <div class="step">
+                <div class="step__number">3</div>
+                <div class="step__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <h3 class="step__title">Приезжайте на оформление</h3>
+                <p class="step__text">Привезите паспорт и водительские права. Подпишите договор и внесите залог</p>
+            </div>
+
+            <div class="step__arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                </svg>
+            </div>
+
+            <div class="step">
+                <div class="step__number">4</div>
+                <div class="step__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <h3 class="step__title">Получите автомобиль</h3>
+                <p class="step__text">Заберите автомобиль и отправляйтесь в поездку. Оформление занимает 15 минут</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+   <section class="section section--alt" id="documents">
+    <div class="container">
+        <h2 class="section__title">Что нужно для аренды</h2>
+        <p class="section__subtitle">Минимум документов и требований — всё просто и понятно</p>
+
+        <div class="requirements">
+            <div class="requirement">
+                <div class="requirement__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <h3 class="requirement__title">Требования к водителю</h3>
+                <ul class="requirement__list">
+                    <li>Возраст от 21 года</li>
+                    <li>Стаж вождения от 3 лет</li>
+                    <li>Гражданство РФ или вид на жительство</li>
+                </ul>
+            </div>
+
+            <div class="requirement">
+                <div class="requirement__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                    </svg>
+                </div>
+                <h3 class="requirement__title">Документы</h3>
+                <ul class="requirement__list">
+                    <li>Паспорт гражданина РФ</li>
+                    <li>Водительское удостоверение</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section" id="conditions">
+    <div class="container">
+        <h2 class="section__title">Условия аренды</h2>
+        <p class="section__subtitle">Прозрачные условия без скрытых платежей и неожиданных сюрпризов</p>
+
+        <div class="conditions-list">
+            <div class="condition">
+                <div class="condition__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <div class="condition__content">
+                    <div class="condition__label">Минимальный срок аренды</div>
+                    <div class="condition__value">1 сутки</div>
+                </div>
+            </div>
+
+            <div class="condition">
+                <div class="condition__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                    </svg>
+                </div>
+                <div class="condition__content">
+                    <div class="condition__label">Пробег</div>
+                    <div class="condition__value">Без ограничений</div>
+                </div>
+            </div>
+
+            <div class="condition">
+                <div class="condition__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="20" height="14" rx="2"/>
+                        <line x1="2" y1="10" x2="22" y2="10"/>
+                    </svg>
+                </div>
+                <div class="condition__content">
+                    <div class="condition__label">Залог</div>
+                    <div class="condition__value">Уточняется у менеджера</div>
+                </div>
+            </div>
+
+            <div class="condition">
+                <div class="condition__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <div class="condition__content">
+                    <div class="condition__label">Страховка</div>
+                    <div class="condition__value">Не включена в стоимость, уточняется отдельно</div>
+                </div>
+            </div>
+
+            <div class="condition">
+                <div class="condition__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                </div>
+                <div class="condition__content">
+                    <div class="condition__label">Зона подачи</div>
+                    <div class="condition__value">Санкт-Петербург и Ленинградская область</div>
+                </div>
+            </div>
+
+            <div class="condition">
+                <div class="condition__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <div class="condition__content">
+                    <div class="condition__label">Режим работы</div>
+                    <div class="condition__value">Ежедневно с 9:00 до 21:00</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section section--alt" id="trust">
+    <div class="container">
+        <h2 class="section__title">Безопасность и доверие</h2>
+        <p class="section__subtitle">Работаем честно и открыто — чтобы вы чувствовали себя спокойно</p>
+
+        <div class="trust-grid">
+            <div class="trust-card">
+                <div class="trust-card__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                    </svg>
+                </div>
+                <h3 class="trust-card__title">Прозрачные условия</h3>
+                <p class="trust-card__text">Все условия аренды прописаны в договоре. Никаких скрытых платежей и неожиданных доплат</p>
+            </div>
+
+            <div class="trust-card">
+                <div class="trust-card__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3 class="trust-card__title">Официальный договор</h3>
+                <p class="trust-card__text">Работаем по закону. Заключаем официальный договор аренды и выдаём все необходимые документы</p>
+            </div>
+
+            <div class="trust-card">
+                <div class="trust-card__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                </div>
+                <h3 class="trust-card__title">Проверенные автомобили</h3>
+                <p class="trust-card__text">Регулярное техническое обслуживание и полная проверка автомобиля перед каждой выдачей клиенту</p>
+            </div>
+
+            <div class="trust-card">
+                <div class="trust-card__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                </div>
+                <h3 class="trust-card__title">Поддержка в поездке</h3>
+                <p class="trust-card__text">Менеджер на связи 24/7. Если возникнут вопросы или проблемы — мы поможем решить их быстро</p>
+            </div>
+
+            <div class="trust-card">
+                <div class="trust-card__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="20" height="14" rx="2"/>
+                        <line x1="2" y1="10" x2="22" y2="10"/>
+                    </svg>
+                </div>
+                <h3 class="trust-card__title">Возврат залога</h3>
+                <p class="trust-card__text">Залог возвращается сразу после возврата автомобиля. Без задержек и лишних вопросов</p>
+            </div>
+
+            <div class="trust-card">
+                <div class="trust-card__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <polyline points="21 15 16 10 5 21"/>
+                    </svg>
+                </div>
+                <h3 class="trust-card__title">Честная оценка состояния</h3>
+                <p class="trust-card__text">Фото и видео автомобиля до и после аренды. Вы точно знаете, в каком состоянии берёте и возвращаете машину</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+   <section class="section" id="faq">
+    <div class="container">
+        <h2 class="section__title">Часто задаваемые вопросы</h2>
+        <p class="section__subtitle">Ответы на самые популярные вопросы об аренде JAC J7</p>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span class="faq-question__text">Какие документы нужны для аренды?</span>
+                    <span class="faq-question__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Для аренды вам понадобятся:</p>
+                    <ul>
+                        <li>Паспорт гражданина РФ</li>
+                        <li>Водительское удостоверение (стаж от 3 лет)</li>
+                    </ul>
+                    <p>Возраст водителя — от 21 года.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span class="faq-question__text">Включена ли страховка в стоимость?</span>
+                    <span class="faq-question__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Страховка не включена в базовую стоимость аренды. Вы можете оформить ОСАГО или КАСКО дополнительно — условия и стоимость уточняются у менеджера при бронировании.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span class="faq-question__text">Есть ли ограничение по пробегу?</span>
+                    <span class="faq-question__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Нет, пробег без ограничений. Вы можете ездить сколько нужно — дополнительных платежей за километры не будет.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span class="faq-question__text">Что входит в стоимость аренды?</span>
+                    <span class="faq-question__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>В стоимость аренды входит:</p>
+                    <ul>
+                        <li>Автомобиль JAC J7 в исправном состоянии</li>
+                        <li>Без ограничения пробега</li>
+                        <li>Подача автомобиля по Санкт-Петербургу</li>
+                        <li>Поддержка менеджера 24/7</li>
+                    </ul>
+                    <p>Залог, страховка и топливо оплачиваются отдельно.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span class="faq-question__text">Можно ли вернуть автомобиль раньше срока?</span>
+                    <span class="faq-question__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Да, вы можете вернуть автомобиль раньше запланированного срока. Условия перерасчёта стоимости уточняются у менеджера и зависят от тарифа.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span class="faq-question__text">Как оплатить аренду?</span>
+                    <span class="faq-question__icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Оплата принимается наличными или переводом на карту при оформлении автомобиля. Залог также вносится при получении автомобиля и возвращается при возврате.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section section--alt" id="contact">
+    <div class="container">
+        <h2 class="section__title">Оставить заявку</h2>
+        <p class="section__subtitle">Заполните форму, и мы свяжемся с вами в течение 15 минут</p>
+
+        <div class="form-wrapper">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name" class="form-label">Ваше имя *</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        class="form-input" 
+                        placeholder="Иван"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone" class="form-label">Телефон *</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        class="form-input" 
+                        placeholder="+7"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="message" class="form-label">Комментарий</label>
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        class="form-textarea" 
+                        placeholder="Укажите желаемые даты аренды или дополнительные пожелания"
+                        rows="4"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--lg">Отправить заявку</button>
+
+                <p class="form-note">
+                    Нажимая кнопку, вы соглашаетесь с 
+                    <a href="#">политикой конфиденциальности</a>
+                </p>
+            </form>
+
+            <div class="form-success" id="formSuccess">
+                <div class="form-success__icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                        <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                </div>
+                <h3 class="form-success__title">Заявка отправлена!</h3>
+                <p class="form-success__text">Мы свяжемся с вами в рабочее время</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section" id="contacts">
+    <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <p class="section__subtitle">Свяжитесь с нами удобным способом</p>
+
+        <div class="contacts-grid">
+            <div class="contact-card">
+                <div class="contact-card__icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </div>
+                <h3 class="contact-card__title">Телефон</h3>
+                <p class="contact-card__text">
+                    <a href="tel:" class="contact-card__link">+7 (___) ___-__-__</a>
+                </p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card__icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                </div>
+                <h3 class="contact-card__title">Email</h3>
+                <p class="contact-card__text">
+                    <a href="mailto:" class="contact-card__link">info@example.com</a>
+                </p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card__icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                </div>
+                <h3 class="contact-card__title">Адрес</h3>
+                <p class="contact-card__text">Санкт-Петербург</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card__icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <h3 class="contact-card__title">Режим работы</h3>
+                <p class="contact-card__text">Ежедневно с 9:00 до 21:00</p>
+            </div>
+        </div>
+
+        <div class="messengers">
+            <h3 class="messengers__title">Мы в мессенджерах</h3>
+            <div class="messengers__links">
+                <a href="#" class="messenger-link">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                    WhatsApp
+                </a>
+                <a href="#" class="messenger-link">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
+                    Telegram
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer">
+    <div class="container">
+        <p>© 2026 Прокат JAC J7. Все права защищены.</p>
+        <p style="margin-top: 12px; font-size: 13px; max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.6;">
+            Информация на сайте не является публичной офертой. Цены, наличие автомобилей и условия аренды уточняйте у менеджера.
+        </p>
+        <p style="margin-top: 16px;">
+            <a href="#">Политика конфиденциальности</a>
+        </p>
+    </div>
+</footer>
+
+    <script>
+        // Мобильное меню
+        const burger = document.getElementById('burger');
+        const nav = document.getElementById('nav');
+
+        burger.addEventListener('click', () => {
+            nav.classList.toggle('nav--open');
+        });
+
+        // Закрываем меню при клике на ссылку
+        document.querySelectorAll('.nav__link').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('nav--open');
+            });
+        });
+		        // FAQ аккордеон
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Закрываем все остальные вопросы
+                faqItems.forEach(otherItem => {
+                    otherItem.classList.remove('active');
+                    otherItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+                
+                // Если текущий вопрос не был активен — открываем его
+                if (!isActive) {
+                    item.classList.add('active');
+                    question.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+		                // Форма заявки
+        const contactForm = document.getElementById('contactForm');
+        const formSuccess = document.getElementById('formSuccess');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault(); // Предотвращаем реальную отправку формы
+            
+            // Получаем поля формы
+            const nameField = document.getElementById('name');
+            const phoneField = document.getElementById('phone');
+            
+            // Сбрасываем предыдущие ошибки
+            clearErrors();
+            
+            // Проверяем заполнение полей
+            let isValid = true;
+            
+            if (!nameField.value.trim()) {
+                showError(nameField, 'Это поле обязательно для заполнения');
+                isValid = false;
+            }
+            
+            if (!phoneField.value.trim()) {
+                showError(phoneField, 'Это поле обязательно для заполнения');
+                isValid = false;
+            }
+            
+            // Если все поля заполнены — отправляем форму
+            if (isValid) {
+                // Показываем уведомление об успехе
+                formSuccess.classList.add('show');
+                
+                // Очищаем форму
+                contactForm.reset();
+                
+                // Скрываем уведомление через 5 секунд
+                setTimeout(() => {
+                    formSuccess.classList.remove('show');
+                }, 5000);
+            }
+        });
+
+        // Функция показа ошибки
+        function showError(field, message) {
+            field.style.borderColor = '#EF4444';
+            
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'form-error';
+            errorDiv.textContent = message;
+            errorDiv.style.color = '#EF4444';
+            errorDiv.style.fontSize = '13px';
+            errorDiv.style.marginTop = '6px';
+            
+            field.parentNode.appendChild(errorDiv);
+        }
+
+        // Функция очистки ошибок
+        function clearErrors() {
+            // Удаляем все сообщения об ошибках
+            document.querySelectorAll('.form-error').forEach(error => {
+                error.remove();
+            });
+            
+            // Сбрасываем красные рамки
+            document.querySelectorAll('.form-input, .form-textarea').forEach(field => {
+                field.style.borderColor = '';
+            });
+        }
+
+        // Убираем ошибки при вводе
+        document.querySelectorAll('.form-input, .form-textarea').forEach(field => {
+            field.addEventListener('input', () => {
+                field.style.borderColor = '';
+                const error = field.parentNode.querySelector('.form-error');
+                if (error) {
+                    error.remove();
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
